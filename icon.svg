@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 36 36">
+  <defs>
+    <linearGradient id="noel-icon-pine" x1="0" y1="0" x2="0.35" y2="1">
+      <stop offset="0" stop-color="#237B61"/>
+      <stop offset="0.55" stop-color="#155D49"/>
+      <stop offset="1" stop-color="#0C4033"/>
+    </linearGradient>
+    <linearGradient id="noel-icon-gold" x1="0" y1="0" x2="0.25" y2="1">
+      <stop offset="0" stop-color="#FFE6A5"/>
+      <stop offset="0.5" stop-color="#EDC16D"/>
+      <stop offset="1" stop-color="#D29D4B"/>
+    </linearGradient>
+  </defs>
+  <circle cx="18" cy="4.9" r="2.05" fill="none" stroke="#C99B50" stroke-width="1.25"/>
+  <circle cx="18" cy="21.5" r="11.55" fill="url(#noel-icon-pine)"/>
+  <path d="M11.1 18.4C12.15 15.5 14.2 13.6 17.1 12.65" fill="none" stroke="#9BE1C4" stroke-width="1.25" stroke-linecap="round" opacity="0.6"/>
+  <rect x="14.15" y="6.75" width="7.7" height="4.4" rx="1.35" fill="url(#noel-icon-gold)"/>
+  <rect x="15.4" y="7.4" width="2.1" height="2.8" rx="0.9" fill="#FFF3CC" opacity="0.55"/>
+  <path d="M18 14.35C18.5 18.7 20.25 20.55 24.45 21.05C20.25 21.55 18.5 23.4 18 27.75C17.5 23.4 15.75 21.55 11.55 21.05C15.75 20.55 17.5 18.7 18 14.35Z" fill="url(#noel-icon-gold)"/>
+  <path d="M18 18.55C18.24 20.55 19.1 21.46 21.15 21.72C19.1 21.98 18.24 22.89 18 24.9C17.76 22.89 16.9 21.98 14.85 21.72C16.9 21.46 17.76 20.55 18 18.55Z" fill="#FFF5D4" opacity="0.7"/>
+</svg>

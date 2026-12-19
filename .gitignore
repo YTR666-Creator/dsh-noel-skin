@@ -1,0 +1,17 @@
+# dependencies and build output
+node_modules/
+dist/
+*.tgz
+
+# local tooling, environment and logs
+.env
+.env.*
+.tools/
+*.log
+*.tmp
+
+# OS / editor metadata
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

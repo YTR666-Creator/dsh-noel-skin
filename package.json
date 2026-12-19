@@ -1,0 +1,63 @@
+{
+  "name": "@local/noel-skin",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Evergreen Noël — a candlelit Christmas pine skin for DeepSeek Harness.",
+  "type": "module",
+  "license": "MIT",
+  "author": "YTR666-Creator",
+  "homepage": "https://github.com/YTR666-Creator/dsh-noel-skin#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/YTR666-Creator/dsh-noel-skin.git"
+  },
+  "bugs": {
+    "url": "https://github.com/YTR666-Creator/dsh-noel-skin/issues"
+  },
+  "keywords": [
+    "deepseek-harness",
+    "dsh",
+    "dsh-plugin",
+    "theme",
+    "skin",
+    "christmas",
+    "ui"
+  ],
+  "engines": {
+    "dsh": "^0.3.0-rc.4"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "docs",
+    "icon.svg",
+    "README.md",
+    "LICENSE",
+    "CHANGELOG.md"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-renderer",
+        "@deepseek-ai/dsh-client-ui-layout",
+        "@deepseek-ai/dsh-client-ui-theme",
+        "@deepseek-ai/dsh-client-locale",
+        "@deepseek-ai/dsh-client-ui-conversation",
+        "@deepseek-ai/dsh-client-ui-sidebar"
+      ]
+    }
+  }
+}
